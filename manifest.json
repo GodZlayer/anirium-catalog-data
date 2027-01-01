@@ -1,0 +1,251 @@
+{
+    "generated_at": "2027-01-01T00:36:38+00:00",
+    "app_version": "3.0.156",
+    "retention_days": 15,
+    "chunk_mb": 32,
+    "catalog": {
+        "snapshot_rev": 13019004,
+        "safe_full": [
+            {
+                "path": "catalog/safe/full/part-001.ndjson.gz",
+                "file": "part-001.ndjson.gz",
+                "bytes": 9235096,
+                "rows": 18002,
+                "sha256": "7b8b2d124d93f2c5e86f0094deeb14b75f917efc7a516ef5efeecdcbe4a7092f"
+            },
+            {
+                "path": "catalog/safe/full/part-002.ndjson.gz",
+                "file": "part-002.ndjson.gz",
+                "bytes": 9176197,
+                "rows": 16417,
+                "sha256": "9dfdfeb489c3a1604922f2c3152456cd513a7bde3384aefb353f438fb7a014f6"
+            },
+            {
+                "path": "catalog/safe/full/part-003.ndjson.gz",
+                "file": "part-003.ndjson.gz",
+                "bytes": 9265646,
+                "rows": 17456,
+                "sha256": "42bc21b138294b25c9beb5c401d4d1f1b241f4b61d9ce882ce465094b5e791b1"
+            },
+            {
+                "path": "catalog/safe/full/part-004.ndjson.gz",
+                "file": "part-004.ndjson.gz",
+                "bytes": 9290309,
+                "rows": 20662,
+                "sha256": "87f6618d60f8ec6b77499c792d499cc45ee99f801a79c14fa8d84e3bf64cfa9a"
+            },
+            {
+                "path": "catalog/safe/full/part-005.ndjson.gz",
+                "file": "part-005.ndjson.gz",
+                "bytes": 9342456,
+                "rows": 22292,
+                "sha256": "2df013cbe57d3d85ee5284b820cfca08e2cd9567a458b0503ccc8c38022c8323"
+            },
+            {
+                "path": "catalog/safe/full/part-006.ndjson.gz",
+                "file": "part-006.ndjson.gz",
+                "bytes": 9331828,
+                "rows": 21693,
+                "sha256": "1266993458a8c567bfc49819b79f38b4056d574e6cb7479368a5402c45788ef1"
+            },
+            {
+                "path": "catalog/safe/full/part-007.ndjson.gz",
+                "file": "part-007.ndjson.gz",
+                "bytes": 9308768,
+                "rows": 22783,
+                "sha256": "b3d2bdbb210cc0068fe6d3cb7466c09a210fb95220ef6651a7cebdd7d909d84a"
+            },
+            {
+                "path": "catalog/safe/full/part-008.ndjson.gz",
+                "file": "part-008.ndjson.gz",
+                "bytes": 9413680,
+                "rows": 22398,
+                "sha256": "3fa4c284b143207d040daea88f1504a0969be721adb3f7d95a27534a00910a57"
+            },
+            {
+                "path": "catalog/safe/full/part-009.ndjson.gz",
+                "file": "part-009.ndjson.gz",
+                "bytes": 9332727,
+                "rows": 22743,
+                "sha256": "cb43b599773079e0c491f7a0ac4b926cab1cdbbeb0d3736c3d7874ccc3a45da4"
+            },
+            {
+                "path": "catalog/safe/full/part-010.ndjson.gz",
+                "file": "part-010.ndjson.gz",
+                "bytes": 9258109,
+                "rows": 24504,
+                "sha256": "50dd83b5efd6b6c9a92700418851c18ea1721f806ba95bf378af80cc3246afc5"
+            },
+            {
+                "path": "catalog/safe/full/part-011.ndjson.gz",
+                "file": "part-011.ndjson.gz",
+                "bytes": 9313061,
+                "rows": 22687,
+                "sha256": "3b91790f760fb9fe0f1fecbacd9ddb3a09a63b0d9627285fb383c75d0cd83bd0"
+            },
+            {
+                "path": "catalog/safe/full/part-012.ndjson.gz",
+                "file": "part-012.ndjson.gz",
+                "bytes": 9351996,
+                "rows": 22200,
+                "sha256": "b4e3ea7183683a327acf9e0038293328922cc1849239613c422be9733287d1b4"
+            },
+            {
+                "path": "catalog/safe/full/part-013.ndjson.gz",
+                "file": "part-013.ndjson.gz",
+                "bytes": 9256479,
+                "rows": 22604,
+                "sha256": "cb753c0f330c71aa0e0881164b54b3f1733a70d568c9d1a026c1a4a335525a84"
+            },
+            {
+                "path": "catalog/safe/full/part-014.ndjson.gz",
+                "file": "part-014.ndjson.gz",
+                "bytes": 9345276,
+                "rows": 21634,
+                "sha256": "a26233fe77242586deb21c80486252fbce0c41de805a38147f1c1ad582e4c939"
+            },
+            {
+                "path": "catalog/safe/full/part-015.ndjson.gz",
+                "file": "part-015.ndjson.gz",
+                "bytes": 9285783,
+                "rows": 23308,
+                "sha256": "2cf06f20c08015a69fecf8d1f77a8ca3d532b5ff965a2b17c72595b211bd3876"
+            },
+            {
+                "path": "catalog/safe/full/part-016.ndjson.gz",
+                "file": "part-016.ndjson.gz",
+                "bytes": 9283831,
+                "rows": 22412,
+                "sha256": "259a99050263478a8d5e65407ed280adb776ec659f9fbe203956738eaceaf744"
+            },
+            {
+                "path": "catalog/safe/full/part-017.ndjson.gz",
+                "file": "part-017.ndjson.gz",
+                "bytes": 9319836,
+                "rows": 22981,
+                "sha256": "31b9dd1ef05fd8ed86c2e55262a80610ec2aa4b5bb9cde1604d2f6bb6ceb6586"
+            },
+            {
+                "path": "catalog/safe/full/part-018.ndjson.gz",
+                "file": "part-018.ndjson.gz",
+                "bytes": 9357505,
+                "rows": 22873,
+                "sha256": "71a50f3d984cad56f775582e087de322ae19323255dc90d20146a2b38feb5eb2"
+            },
+            {
+                "path": "catalog/safe/full/part-019.ndjson.gz",
+                "file": "part-019.ndjson.gz",
+                "bytes": 9277924,
+                "rows": 23723,
+                "sha256": "4dfe232d9c700033bc13b61224f9ac1d74f332af441613408fa1edfca1a759a7"
+            },
+            {
+                "path": "catalog/safe/full/part-020.ndjson.gz",
+                "file": "part-020.ndjson.gz",
+                "bytes": 9331593,
+                "rows": 22766,
+                "sha256": "45f39a4a61e99a0f5c6bb481512f04924650c2ff2ffdc59e3e1c38eb162a4d57"
+            },
+            {
+                "path": "catalog/safe/full/part-021.ndjson.gz",
+                "file": "part-021.ndjson.gz",
+                "bytes": 9351372,
+                "rows": 21269,
+                "sha256": "56aaf0a528fa4d24fe39f6b4ae5e5a4fad51f237c08a669212220361920d7614"
+            },
+            {
+                "path": "catalog/safe/full/part-022.ndjson.gz",
+                "file": "part-022.ndjson.gz",
+                "bytes": 8377206,
+                "rows": 20217,
+                "sha256": "8ed5f89ae0457356a6fbb9a56c1a4dc8a990659d840553581334e238569c9837"
+            }
+        ],
+        "adult_full": [
+            {
+                "path": "catalog/adult/full/part-001.ndjson.gz",
+                "file": "part-001.ndjson.gz",
+                "bytes": 8850031,
+                "rows": 18322,
+                "sha256": "800ec0e5d9b26d507f300f223adc53f6580e802888a7a2d8e702ee905cda797b"
+            },
+            {
+                "path": "catalog/adult/full/part-002.ndjson.gz",
+                "file": "part-002.ndjson.gz",
+                "bytes": 8805882,
+                "rows": 20414,
+                "sha256": "da7ae7d67b638496fafe03e00680d2b3528406c522a9b52b59d46b7cc28cbae9"
+            },
+            {
+                "path": "catalog/adult/full/part-003.ndjson.gz",
+                "file": "part-003.ndjson.gz",
+                "bytes": 8807171,
+                "rows": 21360,
+                "sha256": "1b25d20b196bbe8207f6d15222eca31798cb1bc7f68d486b525c0bfad83b8ebe"
+            },
+            {
+                "path": "catalog/adult/full/part-004.ndjson.gz",
+                "file": "part-004.ndjson.gz",
+                "bytes": 8798248,
+                "rows": 21602,
+                "sha256": "e5c4f6c8211334d8eff7b3fbee3092cfcc7f25487347f3b1302ced51e1458f7a"
+            },
+            {
+                "path": "catalog/adult/full/part-005.ndjson.gz",
+                "file": "part-005.ndjson.gz",
+                "bytes": 8798699,
+                "rows": 21457,
+                "sha256": "1c78236e5ba63cd1ca4085b6683189fd1ad3f441a91102ca587e0e4b18cb5973"
+            },
+            {
+                "path": "catalog/adult/full/part-006.ndjson.gz",
+                "file": "part-006.ndjson.gz",
+                "bytes": 8788319,
+                "rows": 21598,
+                "sha256": "d6f88b0d11b971695aa99b0dd65f21dfd853b467c31d1f8cf0c1aef5d655fd9c"
+            },
+            {
+                "path": "catalog/adult/full/part-007.ndjson.gz",
+                "file": "part-007.ndjson.gz",
+                "bytes": 8803774,
+                "rows": 21404,
+                "sha256": "912ec0252e4e403a8093226b107d4052a6d3b1318408dca462c27c7b42e8c415"
+            },
+            {
+                "path": "catalog/adult/full/part-008.ndjson.gz",
+                "file": "part-008.ndjson.gz",
+                "bytes": 8774615,
+                "rows": 21614,
+                "sha256": "9fcd6ca39087d24963e262041168534159dd9c91e30801d0a4a538211647190c"
+            },
+            {
+                "path": "catalog/adult/full/part-009.ndjson.gz",
+                "file": "part-009.ndjson.gz",
+                "bytes": 8812288,
+                "rows": 21637,
+                "sha256": "144c0a705909b0231dbfc93ee9e4a38505f2683d6e7ea1cdfc42af7246a36371"
+            },
+            {
+                "path": "catalog/adult/full/part-010.ndjson.gz",
+                "file": "part-010.ndjson.gz",
+                "bytes": 4806339,
+                "rows": 11887,
+                "sha256": "bb9bf742a6fc14d83ec62580ae6ba590c81df9ba542348468cb58aa23a6123c8"
+            }
+        ],
+        "deltas": []
+    },
+    "global": {
+        "global_rev": 1798763798,
+        "full": [
+            {
+                "path": "global/full/part-001.ndjson.gz",
+                "file": "part-001.ndjson.gz",
+                "bytes": 41545,
+                "rows": 924,
+                "sha256": "b64d37d4f95617e496492df253039e9e52f8bfcf90700c54f6842d439d4f0331"
+            }
+        ],
+        "deltas": []
+    }
+}
