@@ -1,10 +1,10 @@
 {
-    "generated_at": "2027-01-01T00:36:38+00:00",
-    "app_version": "3.0.156",
-    "retention_days": 15,
+    "generated_at": "2027-01-02T15:37:43+00:00",
+    "app_version": "3.0.179",
+    "mode": "append-only",
     "chunk_mb": 32,
     "catalog": {
-        "snapshot_rev": 13019004,
+        "snapshot_rev": 18527865,
         "safe_full": [
             {
                 "path": "catalog/safe/full/part-001.ndjson.gz",
@@ -233,19 +233,296 @@
                 "sha256": "bb9bf742a6fc14d83ec62580ae6ba590c81df9ba542348468cb58aa23a6123c8"
             }
         ],
-        "deltas": []
+        "deltas": [
+            {
+                "date": "2027-01-02",
+                "from_rev": 13965180,
+                "to_rev": 18527865,
+                "safe": [
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-001.ndjson.gz",
+                        "file": "safe-001.ndjson.gz",
+                        "bytes": 6944453,
+                        "rows": 6889,
+                        "sha256": "bba0d9f39025aadafd2849a333397c98f83fbb3fe60e481caa955200b1fbf055"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-002.ndjson.gz",
+                        "file": "safe-002.ndjson.gz",
+                        "bytes": 6581490,
+                        "rows": 5235,
+                        "sha256": "1e1ad97d974c69f5e4699bd2dda59f6cba69fc915f2026ee7e65771468cc2a4c"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-003.ndjson.gz",
+                        "file": "safe-003.ndjson.gz",
+                        "bytes": 6665734,
+                        "rows": 6100,
+                        "sha256": "9ca4b84da1385e33508b33722a850c5e26dbc08e748d1621b47201e642e46930"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-004.ndjson.gz",
+                        "file": "safe-004.ndjson.gz",
+                        "bytes": 6632542,
+                        "rows": 5524,
+                        "sha256": "11e67b385386c229df4d3f2cb50c70fecf9cbefbeee121ebfa5349c39ddfd45b"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-005.ndjson.gz",
+                        "file": "safe-005.ndjson.gz",
+                        "bytes": 6643932,
+                        "rows": 5526,
+                        "sha256": "3ac788e569745678cba79b2385e0971ab4b0f7ddd9d111d8a112874cd730ed9f"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-006.ndjson.gz",
+                        "file": "safe-006.ndjson.gz",
+                        "bytes": 6709106,
+                        "rows": 5867,
+                        "sha256": "07b59290a4c15102508f608a96858b6af0aa9f42b1595ca08e3a2f9a172f4cc7"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-007.ndjson.gz",
+                        "file": "safe-007.ndjson.gz",
+                        "bytes": 6740479,
+                        "rows": 5582,
+                        "sha256": "e468eadbe58a3ce7c17daab8dce72153c176c6320d4d3c13c698eea60d2cf5fd"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-008.ndjson.gz",
+                        "file": "safe-008.ndjson.gz",
+                        "bytes": 6631216,
+                        "rows": 4849,
+                        "sha256": "682f0e4b76f33b23d79eb366439d28401eeb6c3e2c4c1d5c303d755f4f80a844"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-009.ndjson.gz",
+                        "file": "safe-009.ndjson.gz",
+                        "bytes": 6645353,
+                        "rows": 5972,
+                        "sha256": "dd2878d203e9cc6b3be065f1bb02936ba73b6ca77f8a802f6e18e71f15929368"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-010.ndjson.gz",
+                        "file": "safe-010.ndjson.gz",
+                        "bytes": 6542055,
+                        "rows": 5493,
+                        "sha256": "71b728c7c24cc823d5cdb27054679b1764e0973752b606708aae789893fcf761"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-011.ndjson.gz",
+                        "file": "safe-011.ndjson.gz",
+                        "bytes": 6604818,
+                        "rows": 5062,
+                        "sha256": "42cc4949aab0feafdebe25406a94e9c927b2b2d1b71d4fe056684808c9e3ebbd"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-012.ndjson.gz",
+                        "file": "safe-012.ndjson.gz",
+                        "bytes": 6621719,
+                        "rows": 6307,
+                        "sha256": "356258d812479d2d78c67c113e777a45475c26e21b4cc21f9f173725a3a75577"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-013.ndjson.gz",
+                        "file": "safe-013.ndjson.gz",
+                        "bytes": 6575543,
+                        "rows": 5197,
+                        "sha256": "3a687dc7052fabe3d91096bb168a1dcad5eee8c6951beab8430b7ed3f1a3634e"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-014.ndjson.gz",
+                        "file": "safe-014.ndjson.gz",
+                        "bytes": 6652950,
+                        "rows": 5580,
+                        "sha256": "00873be147f0e650ce8b4ae2ece2a39830716ee68d9baf517da211da67a55540"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-015.ndjson.gz",
+                        "file": "safe-015.ndjson.gz",
+                        "bytes": 6640054,
+                        "rows": 5053,
+                        "sha256": "42050774913bdcf6bed4ece1b515a9f7ecb98af668b128b2ead3102520159467"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-016.ndjson.gz",
+                        "file": "safe-016.ndjson.gz",
+                        "bytes": 6684374,
+                        "rows": 5829,
+                        "sha256": "a57dbd91b0cc32ec3744f305e99218799d771d1be1ef84f445e7d5859cff226a"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-017.ndjson.gz",
+                        "file": "safe-017.ndjson.gz",
+                        "bytes": 6806079,
+                        "rows": 6009,
+                        "sha256": "30c52c004fd86b28b51e8c5cd65375750e0c110d20c754afcb13a78db41c8243"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-018.ndjson.gz",
+                        "file": "safe-018.ndjson.gz",
+                        "bytes": 6706081,
+                        "rows": 5725,
+                        "sha256": "c1d1c985a1f87a3c1b51f9d3b63e129e310efd9430e0c7dd34b1e4f434ffaf25"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-019.ndjson.gz",
+                        "file": "safe-019.ndjson.gz",
+                        "bytes": 6536731,
+                        "rows": 4602,
+                        "sha256": "29ddfbce3ad68e365667e702cacee8dbdcde716091da02ccb709177ee98e8b44"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-020.ndjson.gz",
+                        "file": "safe-020.ndjson.gz",
+                        "bytes": 6560413,
+                        "rows": 5174,
+                        "sha256": "6c3ae45372f058b60b1c9b5ed5eaeae87b63453220bb15abd1eac7fd72c839da"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-021.ndjson.gz",
+                        "file": "safe-021.ndjson.gz",
+                        "bytes": 6648423,
+                        "rows": 6113,
+                        "sha256": "76279a2d036753a321c52f65d1c9e25f5375048f7b74f335c2cc5943ec228424"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-022.ndjson.gz",
+                        "file": "safe-022.ndjson.gz",
+                        "bytes": 6520471,
+                        "rows": 4582,
+                        "sha256": "18bb6572573589207384c770124fe401d8fb3eeb1a958da14048ffc8f9990923"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-023.ndjson.gz",
+                        "file": "safe-023.ndjson.gz",
+                        "bytes": 6644967,
+                        "rows": 6060,
+                        "sha256": "7c5d79db60123ceb4b0489790a427f1011270c0219e155dfc074947c255bc37b"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-024.ndjson.gz",
+                        "file": "safe-024.ndjson.gz",
+                        "bytes": 6510443,
+                        "rows": 4706,
+                        "sha256": "742c0fa1c9e25ac7e57336cbeceb85769fe9b1b8d468b164f6cc70d66bd3ad3c"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-025.ndjson.gz",
+                        "file": "safe-025.ndjson.gz",
+                        "bytes": 6624825,
+                        "rows": 4911,
+                        "sha256": "730bfd7f6a30852c5b6b6e736f596a9f16e6f73bacc3a3c4aaaa4868463ec0b8"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-026.ndjson.gz",
+                        "file": "safe-026.ndjson.gz",
+                        "bytes": 6694341,
+                        "rows": 5310,
+                        "sha256": "ae7fc3e47029d7be637267afe33e34b8b983872493dafe512cec655b1a1e2543"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-027.ndjson.gz",
+                        "file": "safe-027.ndjson.gz",
+                        "bytes": 6646496,
+                        "rows": 5269,
+                        "sha256": "37bcbc7c67fd44213dabd96421d38c135c600739f6268957d1b2bcc432463b72"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/safe-028.ndjson.gz",
+                        "file": "safe-028.ndjson.gz",
+                        "bytes": 5606339,
+                        "rows": 5179,
+                        "sha256": "6e09b9c117d116896aa97ae34cc9b9b757d64182fd45f89fede69eeb9207d3a6"
+                    }
+                ],
+                "adult": [
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-001.ndjson.gz",
+                        "file": "adult-001.ndjson.gz",
+                        "bytes": 6660270,
+                        "rows": 12811,
+                        "sha256": "4ca78846d4de42c54a11b280b2ca9aefc23895765996a3367dfe96ef58ffbddb"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-002.ndjson.gz",
+                        "file": "adult-002.ndjson.gz",
+                        "bytes": 6553426,
+                        "rows": 13677,
+                        "sha256": "035aa13a88f6d4aed9724b435251c39955cd955c3e0bd849d45efec5a3d3c250"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-003.ndjson.gz",
+                        "file": "adult-003.ndjson.gz",
+                        "bytes": 6548947,
+                        "rows": 12814,
+                        "sha256": "5f37cac5e999b941dd1b9abb490eb7c55b98b91a801cfbbf489ea8fac9bbd6e0"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-004.ndjson.gz",
+                        "file": "adult-004.ndjson.gz",
+                        "bytes": 6548310,
+                        "rows": 13057,
+                        "sha256": "35873e10d0807838e7bf3d8a5770712eb55181fe59cb611f7fc135e39c0f1253"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-005.ndjson.gz",
+                        "file": "adult-005.ndjson.gz",
+                        "bytes": 6649758,
+                        "rows": 13215,
+                        "sha256": "4e4fd700cfbb637fd415937883b0b6c8bfbcb89a6df1e5894c8b33cc90768cea"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-006.ndjson.gz",
+                        "file": "adult-006.ndjson.gz",
+                        "bytes": 6564523,
+                        "rows": 13164,
+                        "sha256": "b9f85b2ed7f0ecd233f2ef75b1a2c33ee0d71c8dfedf6c511bcc36fd4ba6daf7"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-007.ndjson.gz",
+                        "file": "adult-007.ndjson.gz",
+                        "bytes": 6568811,
+                        "rows": 13173,
+                        "sha256": "53c33d1feb30a5be4d978ca67dff06feb35d04480eaf037d7cd5839f558a0dcc"
+                    },
+                    {
+                        "path": "catalog/deltas/2027-01-02/adult-008.ndjson.gz",
+                        "file": "adult-008.ndjson.gz",
+                        "bytes": 4435100,
+                        "rows": 8730,
+                        "sha256": "e738bc21386397834966b8f0bb139df9934ff6e55d91e7e26a5f50566f23da5f"
+                    }
+                ]
+            }
+        ]
     },
     "global": {
-        "global_rev": 1798763798,
+        "global_rev": 1798904263,
         "full": [
             {
                 "path": "global/full/part-001.ndjson.gz",
                 "file": "part-001.ndjson.gz",
-                "bytes": 41545,
-                "rows": 924,
-                "sha256": "b64d37d4f95617e496492df253039e9e52f8bfcf90700c54f6842d439d4f0331"
+                "bytes": 71551,
+                "rows": 1668,
+                "sha256": "d48bd13cc69f1fa845acd9166c260f3160ad9298392c626565fa8a9c717dcbb6"
             }
         ],
-        "deltas": []
+        "deltas": [
+            {
+                "date": "2027-01-02",
+                "from_rev": 1798848305,
+                "to_rev": 1798904263,
+                "parts": [
+                    {
+                        "path": "global/deltas/2027-01-02/part-001.ndjson.gz",
+                        "file": "part-001.ndjson.gz",
+                        "bytes": 29121,
+                        "rows": 824,
+                        "sha256": "21421aa6eec78377edd1651697fe27f2217e0827af0b9fa3aad72b7d21a38168"
+                    }
+                ]
+            }
+        ]
     }
 }
